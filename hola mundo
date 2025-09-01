@@ -1,0 +1,8 @@
+print("hola mundo")#esto imprime directamente " hola mundo" en pantalla,sin usar poo todavia
+class saludo:#aqui esta creando una clase de llamada saludo
+    def _init_(self, mensaje):#es el contructor, se ejecuta al crear un objeto. aqui guardamos el mensaje
+        self.mensaje = mensaje 
+        def mostrar(self, mensaje):# es un metodo que imprime el mensaje
+            print("hola")
+            saludo = mensaje("hola mundo")# creo un objeto (instancia) de la clase
+            Saludo = mostrar()# llama al metodo para mostrar el texto
